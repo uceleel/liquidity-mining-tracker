@@ -1,0 +1,12 @@
+{
+  "name": "liquidity-mining-tracker",
+  "version": "1.0.0",
+  "description": "Liquidity Mining Tracker",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
